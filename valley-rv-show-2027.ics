@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Valley RV and Camping Show//EN
+BEGIN:VEVENT
+UID:valley-rv-show-2027@valleyrvshow.com
+SEQUENCE:1
+DTSTAMP:20261218T190000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:🚐 Valley RV & Camping Show
+LOCATION:Century Center\, 120 S Dr. Martin Luther King Jr. Blvd\, South Ben
+ d\, IN 46601
+DESCRIPTION:Shop indoors at the Century Center in South Bend.\n\nShow hours
+  (Eastern time)\nThu\, Jan 14\, 10 am to 8 pm\nFri\, Jan 15\, 10 am to 8 p
+ m\nSat\, Jan 16\, 10 am to 8 pm\nSun\, Jan 17\, noon to 5 pm\n\nTickets at
+  the door\nAdults $12 · Seniors $10 · Kids 15 and under free\n\nWana RV 
+ Center · Showalter RV · Pete's RV Center\n\nCentury Center\, 120 S Dr. M
+ artin Luther King Jr. Blvd\, South Bend\, IN 46601\n\nParking\nhttps://cen
+ turycenter.org/about-us/attend-event-parking/\n\nShow details\nhttps://rvs
+ hows.org/valley-rv-camping-show/
+URL:https://rvshows.org/valley-rv-camping-show/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

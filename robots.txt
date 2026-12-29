@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://valleyrvshow.com/sitemap.xml
